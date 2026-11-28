@@ -29,7 +29,7 @@
 
 ## 🚀 Sobre mí
 
-Ingeniero de software con cerca de 4 años de experiencia construyendo interfaces y plataformas
+Ingeniero de software con 4 años de experiencia construyendo interfaces y plataformas
 para agencias y productos digitales, en remoto. Empecé en frontend (React, Next.js, WordPress
 a medida), desde 2025 trabajo también en backend (APIs, pagos, automatización, paneles de
 administración) y desde 2026 desarrollo apps móviles: probé React Native y hoy trabajo en
